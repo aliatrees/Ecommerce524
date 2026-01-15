@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecommerce524", "Ecommerce524\Ecommerce524.csproj", "{A66400F8-6AAB-43A9-A7EF-49B49EBDB16B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A66400F8-6AAB-43A9-A7EF-49B49EBDB16B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A66400F8-6AAB-43A9-A7EF-49B49EBDB16B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A66400F8-6AAB-43A9-A7EF-49B49EBDB16B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A66400F8-6AAB-43A9-A7EF-49B49EBDB16B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF456CCB-4753-4851-9BD1-DCAADCBDD16D}
+	EndGlobalSection
+EndGlobal
